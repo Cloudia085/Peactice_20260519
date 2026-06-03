@@ -2,12 +2,41 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <title>Practice</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div class="navbar">
+        <div class="nav-container">
+            <a class="logo" href="#">
+                <img src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/0163848842b749c38a767e05caabbbd18d2f6dc9/2026-web-camp/device-pc.svg" alt="logo">
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-label="切換導覽選單">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-item">
+                <li><a href="#">服務項目</a></li>
+                <li><a href="#">專案作品</a></li>
+                <li><a href="#">部落格</a></li>
+                <li><a href="#">與我聯絡</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>BLOGS</h1>
+            <h2>部落格</h2>
+        </div>
+        <span class="hero-deco">BLOG</span>
+    </div>
+
     <div class="container">
         <ul class="menu">
                 <Li class="tab-avtive"><a href="#">全部</a></Li>
@@ -25,7 +54,7 @@
                 <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_1.png?raw=true" alt="">
                 <div class="list-content">
                     <p class="label">UIUX 設計·網頁設計·前端技術</p>
-                    <h2>網頁裡的微互動藝術：利用 CSS 與 JS 動畫為諮詢網站注入靈魂並提升用戶轉化率</h2>
+                    <h3>網頁裡的微互動藝術：利用 CSS 與 JS 動畫為諮詢網站注入靈魂並提升用戶轉化率</h3>
                     <div class="bottom">
                         <p>Oct 16, 2022</p>
                         <div class="tail">
@@ -45,7 +74,7 @@
                 <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_2.png?raw=true" alt="">
                 <div class="list-content">
                     <p class="label">UIUX 設計·設計規範·前端技術</p>
-                    <h2>10年職人手記：如何運用 Figma 與 Storybook 打造美感與邏輯兼具的企業級設計系統</h2>
+                    <h3>10年職人手記：如何運用 Figma 與 Storybook 打造美感與邏輯兼具的企業級設計系統</h3>
                     <div class="bottom">
                         <p>Oct 16, 2022</p>
                         <div class="tail">
@@ -65,7 +94,7 @@
                 <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_3.png?raw=true" alt="">
                 <div class="list-content">
                     <p class="label">品牌設計·平面設計·UIUX 設計</p>
-                    <h2>從平面識別到數位體驗：以「植感生活」為例，探討跨媒體品牌視覺在網頁上的精準轉譯</h2>
+                    <h3>從平面識別到數位體驗：以「植感生活」為例，探討跨媒體品牌視覺在網頁上的精準轉譯</h3>
                     <div class="bottom">
                         <p>Oct 16, 2022</p>
                         <div class="tail">
@@ -85,7 +114,7 @@
                 <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_4.png?raw=true" alt="">
                 <div class="list-content">
                     <p class="label">UIUX 設計·前端技術·AI 趨勢應用</p>
-                    <h2>當 AI 遇上介面設計：資深設計師如何利用生成式工具重塑前端開發工作流與視覺想像力</h2>
+                    <h3>當 AI 遇上介面設計：資深設計師如何利用生成式工具重塑前端開發工作流與視覺想像力</h3>
                     <div class="bottom">
                         <p>Oct 16, 2022</p>
                         <div class="tail">
@@ -101,11 +130,11 @@
                     </div>
                 </div>
             </div>
-                        <div class="list-container">
+            <div class="list-container">
                 <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_5.png?raw=true" alt="">
                 <div class="list-content">
                     <p class="label">前端技術·後端架構·AI 趨勢應用</p>
-                    <h2>揭開金融 App 的設計密碼：如何優化 Open Bank API 的複雜數據呈現與後端串接安全性</h2>
+                    <h3>揭開金融 App 的設計密碼：如何優化 Open Bank API 的複雜數據呈現與後端串接安全性</h3>
                     <div class="bottom">
                         <p>Oct 16, 2022</p>
                         <div class="tail">
@@ -119,9 +148,87 @@
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+                <nav class="pagination" aria-label="分頁導覽">
+                <ul>
+                    <li><a href="#" class="prev" aria-label="上一頁"><i class="fa-solid fa-chevron-left"></i></a></li>
+                    <li><a href="#" class="active" aria-current="page">1</a></li>
+                    <li><a href="#">2</a></li>
+                    <li><a href="#">3</a></li>
+                    <li><span class="dots">...</span></li>
+                    <li><a href="#">20</a></li>
+                    <li><a href="#" class="next" aria-label="下一頁"><i class="fa-solid fa-chevron-right"></i></a></li>
+                </ul>
+                </nav>
+        </div>
+    </div>
+
+    <div class="newspaper">
+        <div class="newspaper-container">
+            <img src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/subscription.png?raw=true" alt="電子報訂閱裝飾圖">
+            <div class="newspaper-content">
+                <div class="newspaper-description">
+                    <div class="newspaper-title">
+                        <p>電子報訂閱</p>
+                        <h1>SUBSCRIPTION</h1>
+                    </div>
+                    <p>你也在追求設計美感與技術落地的完美平衡嗎？作為資深設計師兼工程師，我深知跨領域協作的痛點。訂閱電子報，我將分享如何利用 AI 工具提升產能！</p>
+                </div>
+                <div class="text-field">
+                    <input type="email" id="email" placeholder="電子信箱">
+                    <a class="newspaper-btn" href="www.">送出</a>
                 </div>
             </div>
         </div>
     </div>
+
+    <div class="footer">
+        <div class="contact">
+            <div class="contact-left">
+                <div class="contact-title">
+                    <p>與我聯絡</p>
+                    <h1>CONTACT</h1>
+                </div>
+                <div class="contact-descriptions">
+                    <p>若有數位產品設計和開發相關問題</p>
+                    <p>歡迎填寫表單 或 直接與我聯絡！</p>
+                </div>
+                <div class="contact-links">
+                    <div class="socialmedia">
+                        <img src="img/icon-outline-btn_instagram.png" alt="Instagram圖示">
+                        <img src="img/icon-outline-btn_line.png" alt="Line圖示">
+                        <img src="img/icon-outline-btn_linkedin.png" alt="Linkedin圖示">
+                    </div>
+                    <div class="email">
+                        <i class="fa-solid fa-envelope-open"></i>
+                        <p>service@hexschool.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-right">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="姓名">
+                        <input type="tle" placeholder="手機號碼">
+                    </div>
+                    <input type="email" placeholder="電子信箱">
+                    <textarea placeholder="備註" rows="6"></textarea>
+                    <button type="submit">送出</button>
+                </form>
+            </div>
+        </div>        
+    </div>
+
 </body>
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const navContainer = document.querySelector('.nav-container');
+
+        navToggle.addEventListener('click', () => {
+            const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', String(!expanded));
+            navContainer.classList.toggle('open');
+        });
+    </script>
 </html>
