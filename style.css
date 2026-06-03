@@ -119,7 +119,6 @@ table {
     background-image: url(https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_banner.png?raw=true);
     background-size: cover;
     height: 380px;
-    overflow: hidden;
 }
 
 .hero::before{
